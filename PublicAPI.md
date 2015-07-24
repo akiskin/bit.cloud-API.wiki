@@ -6,31 +6,31 @@
 ##Методы
 
 #### POST /registration
-#### registration - запрос на регистрацию нового абонента
+запрос на регистрацию нового абонента
 * method: `post`
 * path: `/registration`
 
 #### ANY /activation/{id}
-#### activation - подтверждение регистрации через почту
+подтверждение регистрации через почту
 * method: `any`
 * path: `/activation/{id}`
 
 #### ANY /restorepassword/{mail}
-#### restorepassword - запрос на восстановление пароля
+запрос на восстановление пароля
 * method: `any`
 * path: `/restorepassword/{mail}`
 
 #### GET /applications
-#### applications - получить описание доступных приложений
+получить описание доступных приложений
 * method: `get`
 * path: `/applications`
 
 #### GET /tariffs
-#### tariffs - получить описание тарифов
+получить описание тарифов
 * method: `get`
 * path: `/tariffs`
 
 #### GET /tariffs/{id}/quote
-#### tariffs/quote - Получить цену тарифа
+получить цену тарифа
 * method: `get`
 * path: `/tariffs/{id}/quote`
