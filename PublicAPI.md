@@ -12,3 +12,10 @@
 #### activation - подтверждение регистрации через почту
 * method: `any`
 * path: `/activation/{id}`
+
+
+#### restorepassword - запрос на восстановление пароля
+* method: `any`
+* path: `/restorepassword/{mail}`
+
+
