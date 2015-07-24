@@ -5,6 +5,6 @@
 
 ##Методы
 
-#### registration - запрос на регистрацию нового абонента**
+#### registration - запрос на регистрацию нового абонента
 * method: `post`
 * path: `/registration`
