@@ -6,7 +6,32 @@
 
 ##Методы
 
-#### POST /registration
-запрос на регистрацию нового абонента
-* method: `post`
-* path: `/registration`
+#### ANY /authenticate
+проверка авторизации
+* method: `any`
+* path: `/authenticate`
+
+#### GET /mytariffs
+Получить список используемых тарифов
+* method: `get`
+* path: `/mytariffs`
+
+#### POST /mytariffs/{id}
+Обновить параметры тарифа
+* method: `POST`
+* path: `/mytariffs/{id}`
+
+#### GET /balance
+Получить текущий баланс
+* method: `GET`
+* path: `/balance`
+
+#### GET /myapplications
+Получить список приложений (областей данных)
+* method: `GET`
+* path: `/myapplications`
+
+#### GET /myemployees
+Получить список пользователей-сотрудников
+* method: `GET`
+* path: `/myemployees`
