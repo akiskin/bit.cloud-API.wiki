@@ -7,6 +7,6 @@
 
 ###Процесс регистрации абонентов
 
-`registration`
+**registration - запрос на регистрацию нового абонента**
 * method: `post`
 * path: `/registration`
