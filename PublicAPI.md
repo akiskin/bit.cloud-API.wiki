@@ -8,5 +8,5 @@
 ###Процесс регистрации абонентов
 
 `registration`
-*method: `post`
-*path: `/registration`
+* method: `post`
+* path: `/registration`
