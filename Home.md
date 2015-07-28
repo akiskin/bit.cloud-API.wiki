@@ -9,3 +9,7 @@ API состоит из двух частей:
 Общие сведения об API:
 
 HTTP сервис
+
+##Методы:
+
+[GET /applications](GET /applications)
