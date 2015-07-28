@@ -1,16 +1,12 @@
 #Welcome to the bit.cloud-API wiki!
 
-API состоит из двух частей:
 
-[PublicAPI](PublicAPI)
+##Общие сведения об API
 
-[PrivateAPI](PrivateAPI)
+HTTP сервис, вход-выход - JSON
+Аутентификация - BASIC AUTH
 
-Общие сведения об API:
-
-HTTP сервис
-
-##Методы:
+##Методы
 
 [GET /applications](GET_applications)
 
