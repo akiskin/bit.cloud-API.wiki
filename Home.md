@@ -12,4 +12,4 @@ HTTP сервис
 
 ##Методы:
 
-[GET /applications](GET /applications)
+[GET /applications](GET_applications)
