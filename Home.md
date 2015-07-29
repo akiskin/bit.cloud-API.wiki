@@ -22,3 +22,5 @@ HTTP сервис, вход-выход - JSON
 [GET /myapplications](GET_myapplications)
 
 [GET /mytariffs](GET_mytariffs)
+
+[GET /finance/balance](GET_finance_balance)
