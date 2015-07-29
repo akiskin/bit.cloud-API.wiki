@@ -20,3 +20,5 @@ HTTP сервис, вход-выход - JSON
 [GET /mytariffs/{id}/add](GET_mytariffs_id_add)
 
 [GET /myapplications](GET_myapplications)
+
+[GET /mytariffs](GET_mytariffs)
