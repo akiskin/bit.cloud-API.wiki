@@ -13,6 +13,8 @@ HTTP сервис, вход-выход - JSON
 
 [GET /tariffs](GET_tariffs)
 
+[GET /tariffs/{id}](GET_tariffs_id)
+
 [GET /tariffs/{id}/quote](GET_tariffs_id_quote)
 
 [ANY /authenticate](ANY_authenticate)
