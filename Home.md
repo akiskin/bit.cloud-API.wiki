@@ -28,3 +28,5 @@ HTTP сервис, вход-выход - JSON
 [GET /mytariffs/{id}](GET_mytariffs_id)
 
 [GET /finance/balance](GET_finance_balance)
+
+[GET account/registration](GET_account_registration)
