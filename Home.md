@@ -30,3 +30,5 @@ HTTP сервис, вход-выход - JSON
 [GET /finance/balance](GET_finance_balance)
 
 [GET account/registration](GET_account_registration)
+
+[GET account/activation](GET_account_activation)
