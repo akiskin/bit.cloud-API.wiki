@@ -9,6 +9,8 @@ HTTP сервис, вход-выход - JSON
 
 ##Методы
 
+[ANY /authenticate](ANY_authenticate)
+
 [GET /applications](GET_applications)
 
 [GET /tariffs](GET_tariffs)
@@ -17,7 +19,9 @@ HTTP сервис, вход-выход - JSON
 
 [GET /tariffs/{id}/quote](GET_tariffs_id_quote)
 
-[ANY /authenticate](ANY_authenticate)
+[GET /mytariffs](GET_mytariffs)
+
+[GET /mytariffs/{id}](GET_mytariffs_id)
 
 [GET /mytariffs/{id}/add](GET_mytariffs_id_add)
 
@@ -26,10 +30,6 @@ HTTP сервис, вход-выход - JSON
 [GET /mytariffs/{id}/stop](GET_mytariffs_id_stop)
 
 [GET /myapplications](GET_myapplications)
-
-[GET /mytariffs](GET_mytariffs)
-
-[GET /mytariffs/{id}](GET_mytariffs_id)
 
 [GET /finance/balance](GET_finance_balance)
 
