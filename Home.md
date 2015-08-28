@@ -42,3 +42,5 @@ HTTP сервис, вход-выход - JSON
 [GET /myemployees](GET_myemployees)
 
 [GET /myemployees/{id}/applicationrights](GET_myemployees_id_applicationrights)
+
+[GET /myemployees/sessions](GET_myemployees_sessions)
