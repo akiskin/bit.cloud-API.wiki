@@ -44,3 +44,10 @@ HTTP сервис, вход-выход - JSON
 [GET /myemployees/{id}/applicationrights](GET_myemployees_id_applicationrights)
 
 [GET /myemployees/sessions](GET_myemployees_sessions)
+
+
+[GET /account/password/restore/{mail}](GET_account_password_restore)
+
+[GET /account/password/set/{code}/{password}](GET_account_password_set)
+
+[GET /account/password/change/{password}](GET_account_password_change)
