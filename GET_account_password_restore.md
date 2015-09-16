@@ -3,6 +3,7 @@
 * method: `get`
 * path: `/account/password/restore/{mail}`
 * parameters: none
+* аутентификация: `нет`
 
 Пример ответа:
 
