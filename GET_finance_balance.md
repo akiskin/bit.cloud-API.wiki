@@ -4,6 +4,9 @@
 * path: `/finance/balance`
 * parameters: none
 
+RecommendedPaymentDate и RecommendedPaymentDate всегда будут иметь нулевые часы-минуты-секунды
+
+
 Пример ответа:
 
 
