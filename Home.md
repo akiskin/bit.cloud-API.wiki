@@ -51,3 +51,8 @@ HTTP сервис, вход-выход - JSON
 [GET /account/password/set/{code}/{password}](GET_account_password_set)
 
 [GET /account/password/change/{password}](GET_account_password_change)
+
+
+[GET /inforamtion/news](GET_information_news)
+
+[GET /inforamtion/warnings](GET_information_warnings)
