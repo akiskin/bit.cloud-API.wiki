@@ -92,5 +92,6 @@
 	}
 	],
 	"MinAmountOfLicenses": 1,
-	"MaxAmountOfLicenses": 99
+	"MaxAmountOfLicenses": 99,
+	"DescriptionURL": "/baseacc3"
 	}
