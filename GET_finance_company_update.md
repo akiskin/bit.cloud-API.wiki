@@ -1,4 +1,4 @@
-# GET /finance/comapny/update
+# GET /finance/company/update
 
 запрос на формирование детальной выписки и отправки на почту
 
