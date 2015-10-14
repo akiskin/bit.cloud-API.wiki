@@ -9,7 +9,7 @@
 
 Пример входных параметров: 
 
-`data:{"mail": "akiskin@1bit.ru","datefrom": "date": "2015-07-13T00:00:00"","dateto": ""date": "2015-07-30T00:00:00"}`
+`data:{"mail": "akiskin@1bit.ru","datefrom": "date": "2015-07-13T00:00:00","dateto": "date": "2015-07-30T00:00:00"}`
 
 
 Пример ответа:
