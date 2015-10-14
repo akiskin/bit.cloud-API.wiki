@@ -9,10 +9,23 @@ HTTP сервис, вход-выход - JSON
 
 ##Методы
 
+### Общие
+
 [ANY /authenticate](ANY_authenticate)
+
+[GET /account/registration](GET_account_registration)
+
+[GET /account/activation](GET_account_activation)
+
+[GET /account/password/restore/{mail}](GET_account_password_restore)
+
+[GET /account/password/set/{code}/{password}](GET_account_password_set)
+
+[GET /account/password/change/{password}](GET_account_password_change)
 
 [GET /applications](GET_applications)
 
+### Действия с тарифами
 [GET /tariffs](GET_tariffs)
 
 [GET /tariffs/{id}](GET_tariffs_id)
@@ -31,15 +44,16 @@ HTTP сервис, вход-выход - JSON
 
 [GET /myapplications](GET_myapplications)
 
+### Финансовые (денежные) действия
+
 [GET /finance/balance](GET_finance_balance)
 
 [GET /finance/transactions](GET_finance_transactions)
 
-[GET /account/registration](GET_account_registration)
-
-[GET /account/activation](GET_account_activation)
+[GET /finance/senddetailedreport](GET_finance_senddetailedreport)
 
 
+### Действия с пользователями (сотрудниками)
 
 [GET /myemployees](GET_myemployees)
 
@@ -48,12 +62,8 @@ HTTP сервис, вход-выход - JSON
 [GET /myemployees/sessions](GET_myemployees_sessions)
 
 
-[GET /account/password/restore/{mail}](GET_account_password_restore)
 
-[GET /account/password/set/{code}/{password}](GET_account_password_set)
-
-[GET /account/password/change/{password}](GET_account_password_change)
-
+### Инфоцентр
 
 [GET /information/news](GET_information_news)
 
