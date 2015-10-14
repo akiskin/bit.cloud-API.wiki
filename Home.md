@@ -52,6 +52,9 @@ HTTP сервис, вход-выход - JSON
 
 [GET /finance/senddetailedreport](GET_finance_senddetailedreport)
 
+[GET /finance/company](GET_finance_company)
+
+[GET /finance/company/update](GET_finance_company_update)
 
 ### Действия с пользователями (сотрудниками)
 
