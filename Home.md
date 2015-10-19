@@ -44,6 +44,8 @@ HTTP сервис, вход-выход - JSON
 
 [GET /myapplications](GET_myapplications)
 
+[GET /myapplications/{id}/load](GET_myapplications_id_load)
+
 ### Финансовые (денежные) действия
 
 [GET /finance/balance](GET_finance_balance)
