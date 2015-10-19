@@ -42,6 +42,8 @@ HTTP сервис, вход-выход - JSON
 
 [GET /mytariffs/{id}/stop](GET_mytariffs_id_stop)
 
+### Действия с приложениями абонента
+
 [GET /myapplications](GET_myapplications)
 
 [GET /myapplications/{id}/load](GET_myapplications_id_load)
