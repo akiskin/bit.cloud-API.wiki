@@ -76,4 +76,6 @@ HTTP сервис, вход-выход - JSON
 
 [GET /information/news](GET_information_news)
 
+[GET /information/news/{id}](GET_information_news_id)
+
 [GET /information/warnings](GET_information_warnings)
