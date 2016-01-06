@@ -1,7 +1,9 @@
-# GET /mytariffs
+# GET /mytariffs/{id}/{appid}
 получить параметры конкретного используемого тарифа абонента
 * method: `get`
-* path: `/mytariffs/{id}`
+* path: `/mytariffs/{id}/{appid}`
+* {id} - уникальный идентификатор тарифа
+* {appid} - уникальный идентификатор приложения
 * parameters: none
 
 Возвращаемая структура содержит общие данные, массив модулей `modules`, массив опций `options`.
