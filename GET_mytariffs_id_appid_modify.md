@@ -1,7 +1,9 @@
-# GET /mytariffs/{id}/modify
+# GET /mytariffs/{id}/{appid}/modify
 Изменить параметры тарифа
 * method: `GET`
-* path: `/mytariffs/{id}/modify`
+* path: `/mytariffs/{id}/{appid}/modify`
+* {id} - уникальный идентификатор тарифа
+* {appid} - уникальный идентификатор приложения
 * parameters: JSON data {modules[{id}], options[{id}], int nusers}
 
 
