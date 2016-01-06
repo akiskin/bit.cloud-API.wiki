@@ -14,9 +14,9 @@
 
 	[
 	{
-	"ScopeId": "dd6cdee3-1a7e-11e5-ad19-0050560106e5",
-	"ScopeName": "БИТ.Строительство",
-	"ScopeStatus": "Используется",
-	"ScopeURL": "https://fresh03.bit-live.ru/a/teststroy/21"
+	"Id": "dd6cdee3-1a7e-11e5-ad19-0050560106e5",
+	"Name": "БИТ.Строительство",
+	"Status": "Используется",
+	"URL": "https://fresh03.bit-live.ru/a/teststroy/21"
 	}
 	]
