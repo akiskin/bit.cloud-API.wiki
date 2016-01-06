@@ -34,7 +34,7 @@ HTTP сервис, вход-выход - JSON
 
 [GET /mytariffs](GET_mytariffs)
 
-[GET /mytariffs/{id}](GET_mytariffs_id)
+[GET /mytariffs/{id}/{appid}](GET_mytariffs_id_appid)
 
 [GET /mytariffs/{id}/add](GET_mytariffs_id_add)
 
