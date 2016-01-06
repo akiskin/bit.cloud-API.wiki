@@ -40,7 +40,7 @@ HTTP сервис, вход-выход - JSON
 
 [GET GET /mytariffs/{id}/{appid}/modify](GET_mytariffs_id_appid_modify)
 
-[GET /mytariffs/{id}/stop](GET_mytariffs_id_stop)
+[GET /mytariffs/{id}/{appid}/stop](GET_mytariffs_id_appid_stop)
 
 ### Действия с приложениями абонента
 
