@@ -25,6 +25,9 @@ HTTP сервис, вход-выход - JSON
 
 [GET /applications](GET_applications)
 
+[GET /timezones](GET_timezones)
+
+
 ### Действия с тарифами
 [GET /tariffs](GET_tariffs)
 
