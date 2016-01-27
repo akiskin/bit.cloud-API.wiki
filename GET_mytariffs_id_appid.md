@@ -1,7 +1,7 @@
-# GET /mytariffs/{id}/{appid}
+# GET /mytariffs/{id}/show/{appid}
 получить параметры конкретного используемого тарифа абонента
 * method: `get`
-* path: `/mytariffs/{id}/{appid}`
+* path: `/mytariffs/{id}/show/{appid}`
 * {id} - уникальный идентификатор тарифа
 * {appid} - уникальный идентификатор приложения
 * parameters: none
