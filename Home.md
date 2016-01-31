@@ -71,6 +71,10 @@ HTTP сервис, вход-выход - JSON
 
 [GET /myemployees/{id}/applicationrights](GET_myemployees_id_applicationrights)
 
+[GET /myemployees/{id}/block](GET_myemployees_id_block)
+
+[GET /myemployees/{id}/unblock](GET_myemployees_id_unblock)
+
 [GET /myemployees/sessions](GET_myemployees_sessions)
 
 
