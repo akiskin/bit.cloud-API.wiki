@@ -4,7 +4,7 @@
 
 * method: `get`
 * path: `/finance/transactions`
-* parameters: date `login` (optional), date `name` (optional)
+* parameters: date `from` (optional), date `to` (optional)
 
 Дата должна быть в JSON нотации, с нулевыми часами-минутами-секундами (пример: 2015-10-31T00:00:00)
 
