@@ -4,7 +4,7 @@
 
 * method: `GET`
 * path: `/finance/comapny/update`
-* parameters: JSON data {str INN, str KPP, str LegalName} (все обязательные)
+* parameters: JSON data {str INN, str KPP, str LegalName, str MailingAddress} (все обязательные, кроме последнего)
 
 
 Пример входных параметров: 
