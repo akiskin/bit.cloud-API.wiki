@@ -72,6 +72,8 @@ HTTP сервис, вход-выход - JSON
 
 [GET /myemployees/{id}/password/change/{password}](GET_myemployees_id_password_change)
 
+[GET /myemployees/{id}/password/restore](GET_myemployees_id_password_restore)
+
 [GET /myemployees/{id}/applicationrights](GET_myemployees_id_applicationrights)
 
 [GET /myemployees/{id}/block](GET_myemployees_id_block)
