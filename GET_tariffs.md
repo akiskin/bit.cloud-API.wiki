@@ -98,7 +98,8 @@
 	}
 	],
 	"MinAmountOfLicenses": 1,
-	"MaxAmountOfLicenses": 99
+	"MaxAmountOfLicenses": 99,
+	"DescriptionURL": "/basestroy3"
 	},
 	{
 	"TariffName": "БИТ.Строительство.Delux",
