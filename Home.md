@@ -63,6 +63,9 @@ HTTP сервис, вход-выход - JSON
 
 [GET /finance/company/update](GET_finance_company_update)
 
+[GET /finance/sendinvoice](GET_finance_sendinvoice)
+
+
 ### Действия с пользователями (сотрудниками)
 
 [GET /myemployees](GET_myemployees)
